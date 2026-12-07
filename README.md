@@ -133,23 +133,7 @@ Cookies on Juice Shop: `language`, `welcomebanner_status`, `cookieconsent_status
 
 ---
 
-## 9. Submission checklist
-
-| Item | Status |
-|---|---|
-| Notes (Q1–Q8, separate files) | Done |
-| Cheat sheet | Done – move into `Cheat Sheet/` folder |
-| Weekly PDF report and presentation | Done – review slide count against the task (8–10 slides requested) |
-| Writeups folder (6 labs + TryHackMe) | Add your writeup files |
-| Findings / Burp Screenshots folder | Add screenshots |
-| VAPT Report (12–15 page PDF + 8–10 slides) | Check page and slide count |
-| LinkedIn concept post and weekly post (tag DG Interns Hub) | Update status |
-| Optional advanced extension | Optional |
-| Google Drive link shared | Add link here: `________________` |
-
----
-
-## 10. Rules followed
+## 9. Rules followed
 
 - Only free tools were used.
 - Testing was limited to local targets (Juice Shop, DVWA) and authorised public targets (TestPHP, light testing only; PortSwigger labs).
